@@ -237,11 +237,11 @@ If you found this project useful,
 
 ## **Saurabh Kumar**
 
-📧 Email: your-email@example.com
+📧 Email: saurabh73198@gmail.com
 
-💼 LinkedIn: https://linkedin.com/in/your-profile
+💼 LinkedIn: https://www.linkedin.com/in/saurabh-kumar-12108138a?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
-🐙 GitHub: https://github.com/your-username
+🐙 GitHub: https://github.com/saurabh73198-lang
 
 ---
 
